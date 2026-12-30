@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiTaSnO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.81020999
+_cell_length_b   5.81020999
+_cell_length_c   7.78478981
+_cell_angle_alpha   69.76737643
+_cell_angle_beta   69.76737643
+_cell_angle_gamma   94.31472185
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiTaSnO5
+_chemical_formula_sum   'Li2 Ta2 Sn2 O10'
+_cell_volume   225.63501208
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.29636916  0.70117335  0.71816106  1
+  Li  Li1  1  0.70117335  0.29636916  0.21816106  1
+  Ta  Ta2  1  0.99126659  0.00747259  0.48556909  1
+  Ta  Ta3  1  0.00747259  0.99126659  0.98556909  1
+  Sn  Sn4  1  0.36094827  0.63779108  0.25714628  1
+  Sn  Sn5  1  0.63779108  0.36094827  0.75714628  1
+  O  O6  1  0.20754706  0.74808626  0.47496445  1
+  O  O7  1  0.25752453  0.79841530  0.03682581  1
+  O  O8  1  0.79841530  0.25752453  0.53682581  1
+  O  O9  1  0.74808626  0.20754706  0.97496445  1
+  O  O10  1  0.68332630  0.72894685  0.65544459  1
+  O  O11  1  0.27122721  0.31512695  0.84250951  1
+  O  O12  1  0.31512695  0.27122721  0.34250951  1
+  O  O13  1  0.72894685  0.68332630  0.15544459  1
+  O  O14  1  0.05383219  0.94294732  0.74837821  1
+  O  O15  1  0.94294732  0.05383219  0.24837821  1
