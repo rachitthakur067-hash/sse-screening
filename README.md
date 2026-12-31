@@ -82,7 +82,9 @@ Li2ZnBr4 woke up (0.87 → 2.93 Å²). LiTaSiO5 showed no clear diffusion.
 
 The grey dots are the plot twist: pieces of the same run disagree by up to about 3×. Two usable temperatures give Ea ≈ 0.18 ± 0.18 eV, which is **not a measurement**, so we draw no line and quote no room-temperature conductivity.
 
-<!-- REAL_FIGURES -->
+![Real MSD curves](figures/msd_real.png)
+
+![Real Li motion](figures/li_motion_real.gif)
 
 **Is the doped crystal still reasonable?** Its hull energy is **0.019 eV/atom**, under our 0.05 cutoff.
 
