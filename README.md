@@ -1,7 +1,7 @@
-# 🔋 Hunting for solid electrolytes on a laptop GPU
+# 🔋 Hunting for solid electrolytes 
 
 **Can machine learning help find materials that let lithium through but keep electrons out?**
-This project searches for them using one RTX 4060 Laptop GPU (8 GB). By Rachit Thakur.
+This project searches for them.
 
 ![Screening funnel](figures/funnel.gif)
 
